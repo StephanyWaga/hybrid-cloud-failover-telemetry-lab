@@ -1,0 +1,5 @@
+{"timestamp": "2026-12-29T10:56:26.103939+00:00", "target": "127.0.0.1:8080", "status": "UP", "latency_ms": 4.1, "alert": false}
+{"timestamp": "2026-12-29T10:56:26.609108+00:00", "target": "127.0.0.1:8080", "status": "UP", "latency_ms": 0.24, "alert": false}
+{"timestamp": "2026-12-29T10:56:27.109671+00:00", "target": "127.0.0.1:8080", "status": "UP", "latency_ms": 0.21, "alert": false}
+{"timestamp": "2026-12-29T10:56:27.610183+00:00", "target": "127.0.0.1:8080", "status": "UP", "latency_ms": 0.23, "alert": false}
+{"timestamp": "2026-12-29T10:56:28.110867+00:00", "target": "127.0.0.1:8080", "status": "UP", "latency_ms": 0.23, "alert": false}
